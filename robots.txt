@@ -1,0 +1,20 @@
+# robots.txt — allow regular crawlers, block scraping/training bots
+
+User-agent: *
+Disallow: /play/
+
+User-agent: Bingbot
+Disallow: /play/
+Crawl-delay: 5
+
+# Block known training/data-scraping bots
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+Sitemap: https://geometry-dash-gd.poki2.online/sitemap.xml

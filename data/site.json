@@ -1,0 +1,9 @@
+{
+  "title": "GD Games — Play Geometry Dash Online Free",
+  "description": "GD Games is your hub for every Geometry Dash-style game available to play free in your browser. We host all 26 GameDistribution geometry games — from the classic cube-jumper to wave runners, 3D variants, arrow shooters, and neon dash games. Each title is embedded directly on the page for instant play with zero downloads required. Mobile-optimized with touch controls, fullscreen mode, and per-game guides to help you progress.\n\nWhether you want the original Geometry Dash Classic, the extreme challenge of Bloodbath, the chill vibes of Geometry Vibes, or something brand-new like Wave Road 3D — you'll find it all here. Our game pages include level-by-level tips, strategic guides, and detailed obstacle notes to help both new and experienced GD players improve.\n\nAll games use sandboxed iframes for safe, secure browsing. Content is SEO-optimized and server-rendered for fast load times and strong search visibility. GD Games works on desktop, tablet, and mobile — no app install, no account required. Just click and play.",
+  "featured": ["geometry-dash-classic", "geometry-vibes-x-arrow", "geometry-neon-dash-rainbow"],
+  "hero": {
+    "heading": "Play Geometry Dash Games Online",
+    "sub": "26 GD-style games — mobile-optimized, no download required"
+  }
+}

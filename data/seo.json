@@ -1,0 +1,43 @@
+{
+  "site": {
+    "defaultTitle": "GD Games — Play Geometry Dash Online",
+    "titleTemplate": "%s — GD Games",
+    "metaDescription": "Play all 26 Geometry Dash-style games free in your browser. Classic cube jumping, wave runners, neon dash, 3D variants and more — mobile-optimized, no download required.",
+    "keywords": [
+      "geometry dash",
+      "geometry dash unblocked",
+      "geometry dash online",
+      "play geometry dash free",
+      "geometry dash classic",
+      "geometry dash wave",
+      "geometry vibes",
+      "neon geometry dash",
+      "geometry arrow",
+      "wave dash",
+      "geometry runner",
+      "geometry platformer",
+      "unblocked games",
+      "school games",
+      "html5 games",
+      "mobile geometry games"
+    ],
+    "siteUrl": "https://geometry-dash-gd.poki2.online",
+    "defaultImage": "/assets/icon/favicon-512x512.png",
+    "twitterHandle": "@GDGames",
+    "publisher": "GD Games"
+  },
+
+  "perGameTemplate": {
+    "title": "%s — Play Online Free | GD Games",
+    "description": "Play %s in your browser — mobile-friendly, no download required. Tips, guides and more geometry games on GD Games.",
+    "canonicalTemplate": "%s/%s/",
+    "imageTemplate": "%s"
+  },
+
+  "robots": "User-agent: *\nAllow: /\nSitemap: https://geometry-dash-gd.poki2.online/sitemap.xml",
+
+  "openGraph": {
+    "type": "website",
+    "locale": "en_US"
+  }
+}

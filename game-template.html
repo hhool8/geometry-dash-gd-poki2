@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Geometry Dash — Play Online Unblocked | Poki2</title>
+  <meta name="description" content="Play Geometry Dash unblocked in your browser — optimized mobile experience, controls, vault codes and quick tips. No download required." />
+  <meta name="keywords" content="geometry dash, geometry dash unblocked, play geometry dash online, vault codes, geometry guide" />
+  <!-- Favicons: used for browser tab, bookmarks, mobile home screen, and sharing -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icon/favicon-512x512.png">
+    <!-- Favicons: used for browser tab, bookmarks, mobile home screen, and sharing -->
+    <!-- Prefer an SVG favicon for modern browsers; PNG fallbacks remain for older clients -->
+    <link rel="icon" href="/assets/icon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icon/favicon-16x16.png">
+  <link rel="shortcut icon" href="/assets/icon/favicon.ico">
+  <link rel="mask-icon" href="/assets/icon/safari-pinned-tab.svg" color="#ffcb05">
+  <link rel="manifest" href="/assets/icon/site.webmanifest">
+  <meta name="msapplication-TileColor" content="#071422">
+  <meta name="theme-color" content="#071422">
+  <!-- Canonical (helps search engines); updated client-side for per-game pages too -->
+  <link rel="canonical" href="https://geometry-dash-gd.poki2.online/">
+  <!-- Default Open Graph / Twitter image for sharing (can be overridden per-game) -->
+  <meta property="og:image" content="https://geometry-dash-gd.poki2.online/assets/icon/favicon-512x512.png">
+  <meta name="twitter:image" content="https://geometry-dash-gd.poki2.online/assets/icon/favicon-512x512.png">
+  <style>
+    :root{--bg:#0f1720;--card:#0b1220;--muted:#9aa4b2;--accent:#ffcb05}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef6;background:linear-gradient(180deg,#071124 0%,#071b2a 100%)}
+    .wrap{max-width:980px;margin:18px auto;padding:16px}
+    header.site-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .brand{color:var(--accent);font-weight:700;text-decoration:none;font-size:1.1rem}
+    .game-card{background:rgba(255,255,255,0.02);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .embed-wrap{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000;width:100%;max-width:100%;box-sizing:border-box}
+    iframe#gameFrame{position:absolute;inset:0;width:100%;height:100%;border:0;max-width:100%;max-height:70vh}
+    .embed-controls{display:flex;flex-direction:column;width:100%;max-width:100%;border-radius:12px;overflow:hidden;background:transparent;box-sizing:border-box;padding:0 18px;margin:0 auto}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .controls button{background:#0b1220;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:8px 12px;border-radius:8px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+    .meta{margin-top:14px;color:var(--muted);line-height:1.6}
+    /* Reserve vertical space for meta / per-game description to avoid CLS when content is swapped */
+    .meta{min-height:140px}
+    h1{margin:0 0 8px 0;font-size:1.25rem}
+    @media (max-width:640px){
+      .wrap{padding:12px}
+      h1{font-size:1.05rem}
+      .controls{flex-direction:row;align-items:center;gap:10px}
+      .controls button{padding:12px 14px;min-height:44px;font-size:1rem}
+      .controls button .btn-label{display:inline-block}
+      .rating-box{margin-left:0;margin-top:8px;align-self:stretch;justify-content:space-between}
+      .rating-box .stars{gap:8px}
+      .rating-box .stars button{padding:10px 12px;font-size:1rem;min-width:36px}
+      .embed-wrap{padding-top:0;height:auto;aspect-ratio:16/9;width:100%;max-width:100%;min-height:180px;max-height:60vw}
+      iframe#gameFrame{position:relative;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;min-height:180px;border:0}
+    }
+    /* button icon labels: hidden by default, visible on small screens for clarity */
+    .controls button .btn-label{display:none;color:var(--muted);font-size:.95rem}
+    @media (max-width:640px){
+      .controls button .btn-label{display:inline-block}
+    }
+    .visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap;border:0;padding:0;margin:-1px}
+    .other-games{margin-top:18px}
+    /* single-column layout: player first, info panels follow below */
+    .page-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+    .player-col{display:flex;flex-direction:column;gap:12px}
+    .info-col{display:flex;flex-direction:column;gap:12px}
+    .info-col .panel{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+    .info-col .panel h3{margin:0 0 8px 0;color:#fff;font-size:1rem}
+    /* keep game list a responsive multi-column grid (left-to-right, top-to-bottom) */
+    .info-col .more-games .games-grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));grid-auto-flow:row}
+    /* visual separator for game detail area (below player) */
+    .game-detail-panel{border-top:1px solid rgba(255,255,255,0.03);padding-top:12px}
+    .games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:10px}
+    .game-card-mini{background:rgba(255,255,255,0.02);padding:8px;border-radius:8px;display:flex;flex-direction:column;gap:8px;align-items:center}
+    .game-card-mini img{width:100%;height:110px;object-fit:cover;border-radius:6px;flex-shrink:0}
+    /* reduce CLS: reserve the thumbnail aspect ratio so layout doesn't shift */
+    .game-card-mini img{aspect-ratio:182/112}
+    /* Reserve space for per-game injected server markup to reduce shifts when client updates it */
+    .root-game-html{min-height:96px;}
+    .game-card-mini .gmeta{font-size:.92rem;color:var(--muted);width:100%}
+    .game-card-mini .gmeta .meta-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .game-card-mini .gmeta .meta-row .title{font-weight:600;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .game-card-mini .gmeta .meta-row .publisher{color:var(--muted);font-size:.92rem;flex-shrink:0;margin-left:8px}
+    /* detail modal */
+    .detail-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none}
+    .detail-card{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#071422;color:#e6eef6;border-radius:12px;max-width:920px;width:94%;display:none;z-index:10000;box-shadow:0 10px 40px rgba(2,6,23,0.8);overflow:hidden}
+    .detail-body{padding:16px}
+    .detail-img{width:100%;height:220px;object-fit:cover}
+    .detail-close{position:absolute;right:10px;top:8px;background:transparent;border:0;color:#fff;font-size:20px;cursor:pointer}
+    /* Mobile landscape: make embed + controls occupy available viewport height
+       and show controls as a bottom overlay to save vertical space. */
+    @media (orientation: landscape) and (max-width:900px){
+      .wrap{padding:8px}
+      .embed-controls{position:relative;width:100%;height:calc(100vh - 72px);max-height:100vh;padding:0 18px}
+      .embed-wrap{padding-top:0;height:100%}
+      iframe#gameFrame{position:relative;width:100%;height:100%;max-height:100%}
+      .controls{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:8px;align-items:center;justify-content:flex-start;background:linear-gradient(180deg,rgba(11,18,32,0.85),rgba(11,18,32,0.7));padding:8px;border-radius:10px;backdrop-filter:blur(6px);box-shadow:0 6px 18px rgba(2,6,23,0.5);}
+      .controls button{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:var(--muted);}
+      .embed-controls .controls{margin-top:0}
+      .game-card{padding-bottom:0}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["VideoGame","SoftwareApplication"],
+    "name": "Geometry Dash",
+    "url": "https://geometry-dash-gd.poki2.online/",
+    "description": "Play Geometry Dash unblocked online — poki2 platformer with levels, vault codes and guides.",
+    "image": "https://geometry-dash-gd.poki2.online/assets/g4-geometry-dash-world-m182x112.jpg",
+    "applicationCategory": "Game",
+    "operatingSystem": "Windows, macOS, iOS, Android, Web",
+    "author": {"@type":"Organization","name":"Poki2"},
+    "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.7","ratingCount":"15000"}
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-head">
+      <a class="brand" href="./">GD Games</a>
+      <script>
+        (function(){
+          try{
+            var b = document && document.querySelector && document.querySelector('a.brand');
+            if (!b) return;
+            if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string'){
+              var s = String(window._globalSiteRoot);
+              while(s && s.endsWith('/')) s = s.slice(0,-1);
+              b.setAttribute('href', s + '/');
+              return;
+            }
+            if (window._globalRepoBase && typeof window._globalRepoBase === 'string' && window._globalRepoBase.length){
+              var r = String(window._globalRepoBase);
+              if (!r.endsWith('/')) r = r + '/';
+              b.setAttribute('href', r);
+            }
+          }catch(e){}
+        })();
+      </script>
+      <div style="color:var(--muted);font-size:.95rem">Play Geometry Dash — Unblocked & Mobile Friendly</div>
+    </header>
+
+    <main class="game-card page-grid">
+      <div class="player-col">
+        <h1>Geometry Dash</h1>
+        <div class="embed-controls">
+          <div class="embed-wrap" aria-label="Game embed">
+            <iframe id="gameFrame" src="https://ozgames.io/geometry-dash.embed" title="Geometry Dash game" sandbox="allow-scripts allow-same-origin allow-popups" allow="autoplay; fullscreen"></iframe>
+          </div>
+
+          <div class="controls" role="toolbar" aria-label="Game controls">
+        <button id="btnFull" aria-label="Enter fullscreen" title="Fullscreen" style="display:inline-flex;align-items:center;gap:8px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 9V3h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 15v6h-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 3h7v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 21H3v-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="visually-hidden">Fullscreen</span>
+        </button>
+
+        <button id="btnReset" aria-label="Reset game" title="Reset" style="display:inline-flex;align-items:center;gap:8px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.6-6.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 3v6h-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="visually-hidden">Reset</span>
+        </button>
+        </div>
+      </div>
+
+          <!-- Info panels moved below the player (single-column) -->
+          <div class="info-col">
+            <div class="panel game-detail-panel" aria-label="Game Details">
+              <h3>Game Details</h3>
+              <!--ROOT_DESC-->
+              <div id="game-meta" style="margin-top:8px">
+                <div class="root-game-html" style="color:var(--muted)"></div>
+              </div>
+
+            <div class="panel" aria-label="Tips and FAQ">
+              <h3>Tips & FAQ</h3>
+              <div style="color:var(--muted);line-height:1.5">
+                <h4 style="margin:6px 0 4px 0">Quick Start Tips</h4>
+                <ul style="color:var(--muted);margin:6px 0 0 20px">
+                  <li>Controls: Spacebar / Tap / Left click.</li>
+                  <li>Goal: Keep poki2 and time your jumps to avoid spikes and obstacles.</li>
+                  <li>Practice Mode: Use checkpoints in practice mode to train difficult segments.</li>
+                </ul>
+                <h4 style="margin:10px 0 4px 0">Vault Codes</h4>
+                <p style="color:var(--muted);margin:6px 0">Common Vault Codes include: Lenny, Robotop, Blockbite, Neverending. Check back regularly for updates.</p>
+                <h4 style="margin:10px 0 4px 0">FAQ</h4>
+                <div style="color:var(--muted)">
+                  <strong>Do I need to download?</strong> No—click the game window above to play in your browser.<br/>
+                  <strong>Will this work at school?</strong> If network restrictions block third-party embeds, self-hosting the game bundle or serving assets from your own CDN can improve availability.
+                </div>
+              </div>
+            </div>
+            </div>
+
+            <div class="panel more-games" aria-label="More Games">
+              <h3>More Geometry Games</h3>
+              <div id="gamesGrid" class="games-grid"><!--FEATURED_GAMES--></div>
+            </div>
+          </div>
+
+        </main>
+
+  <!-- Detail modal (index.html style) -->
+  <div id="game-detail" class="game-detail" aria-hidden="true">
+    <div id="detail-backdrop" class="detail-backdrop"></div>
+    <div id="detail-card" class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <img id="detail-img" class="detail-img" src="" alt="">
+      <div class="detail-body">
+        <h2 id="detail-title"></h2>
+        <div id="detail-tags" style="color:var(--muted);margin:8px 0"></div>
+        <p id="detail-desc" style="color:var(--muted)"></p>
+      
+      </div>
+    </div>
+  </div>
+
+    <footer style="margin-top:18px;color:var(--muted);font-size:.9rem">© GD Games — Prototype · Template for geometry-dash-gd.poki2.online</footer>
+  </div>
+
+  <script>
+    <!-- detail modal removed: cards directly load games inline -->
+    const iframe = document.getElementById('gameFrame');
+
+    // Global helper to build a canonical per-game URL target. Declared at top-level
+    // so delegated click handlers and other modules can call it without scope issues.
+    function buildTargetForId(id){
+      // If an authoritative site root was injected at build time (ENV_SITE_ROOT),
+      // prefer returning an absolute URL rooted at that value.
+      try{
+        if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string' && window._globalSiteRoot.replace(/\/+$/,'')){
+          try{
+            const siteUrl = new URL(window._globalSiteRoot);
+            const buildOrigin = siteUrl.origin;
+            const buildPath = (siteUrl.pathname || '').replace(/\/+$/,'');
+            // If the build-time origin matches current origin, return absolute URL.
+            if (buildOrigin === location.origin) return buildOrigin.replace(/\/+$/,'') + (buildPath ? buildPath : '') + '/' + id;
+            // If origins differ (preview vs production), return a root-relative path
+            // under the site root's pathname (avoids cross-origin pushState errors).
+            return (buildPath ? (buildPath + '/' + id) : ('/' + id));
+          }catch(err){
+            // fallback to simple string handling
+            const root = window._globalSiteRoot.replace(/\/+$/,'');
+            return root + '/' + id;
+          }
+        }
+      }catch(e){ /* ignore and fall back */ }
+      // otherwise, fall back to repo-base or site-root-relative path
+      let baseRaw = '';
+      if (window._globalRepoBase && typeof window._globalRepoBase === 'string' && window._globalRepoBase.length){
+        baseRaw = window._globalRepoBase.replace(/\/\/+$/,'');
+      } else {
+        baseRaw = '';
+      }
+      if (baseRaw && baseRaw === ('/' + id)) return baseRaw;
+      if (!baseRaw) return '/' + id;
+      return baseRaw + '/' + id;
+    }
+    (async function renderOtherGames(){
+      const grid = document.getElementById('gamesGrid');
+      try{
+        async function fetchGamesJson(){
+          const candidates = [];
+          // derive a repo base path when hosted under a repo subpath (eg. /REPO/)
+          const segs = location.pathname.split('/').filter(Boolean);
+          const repoBase = segs.length > 0 ? ('/' + segs[0]) : '';
+
+          // ensure header logo links to the repo base (so clicking logo returns
+          // to the site root under a repo subpath instead of origin root)
+          try{
+              const brandLink = document.querySelector('a.brand');
+              if (brandLink){
+                try{
+                  // Prefer an injected, authoritative absolute site root when present
+                  if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string' && window._globalSiteRoot.replace(/\/\/+$/,'')){
+                    brandLink.setAttribute('href', window._globalSiteRoot.replace(/\/+$/,'') + '/');
+                  }else{
+                    const norm = (repoBase || '').replace(/\/\/+$/,'');
+                    brandLink.setAttribute('href', norm ? (norm + '/') : './');
+                  }
+                }catch(e){ /* ignore */ }
+              }
+          }catch(e){/* ignore */}
+
+          // prefer build-time full site root when available (injected by generator)
+          try{
+            const siteRootCandidate = (window._globalSiteRoot && typeof window._globalSiteRoot === 'string') ? window._globalSiteRoot.replace(/\/+$/,'') + '/data/games.json' : '';
+            if (siteRootCandidate) candidates.push(siteRootCandidate);
+          }catch(e){}
+          // try relative to current document
+          candidates.push('data/games.json');
+          // try up to two parent directories (handles /g1/ and similar paths)
+          candidates.push('../data/games.json');
+          candidates.push('../../data/games.json');
+          // try canonical link if present (site root)
+          try{
+            const canonical = document.querySelector('link[rel="canonical"]');
+            if (canonical && canonical.href){
+              try{
+                const u = new URL(canonical.href);
+                candidates.push(u.origin + u.pathname.replace(/\/+$/,'') + '/data/games.json');
+              }catch(e){}
+            }
+          }catch(e){}
+          // try repository-style first path (useful on GH Pages with a repo subpath)
+          try{
+            if (repoBase) candidates.push(repoBase + '/data/games.json');
+          }catch(e){}
+
+          console.debug('games.json: candidate URLs ->', candidates);
+          for (const url of candidates){
+            try{
+              console.debug('games.json: trying', url);
+              const r = await fetch(url);
+              if (!r){ console.debug('games.json: no response for', url); continue; }
+              console.debug('games.json: response', url, 'status', r.status, 'content-type', r.headers && r.headers.get ? r.headers.get('content-type') : '');
+              if (!r.ok){ console.debug('games.json: non-ok response for', url); continue; }
+              const ct = (r.headers && r.headers.get) ? (r.headers.get('content-type')||'') : '';
+              if (ct.toLowerCase().indexOf('json') !== -1){ console.debug('games.json: selected (json content-type)', url); return r; }
+              // some servers may omit content-type; do a quick sanity check to avoid HTML
+              const txt = await r.clone().text();
+              if (txt && typeof txt === 'string' && txt.trim().startsWith('<')){ console.debug('games.json: skipped HTML response for', url); continue; }
+              console.debug('games.json: selected (heuristic pass)', url);
+              return r;
+            }catch(e){ console.debug('games.json: fetch error for', url, e); /* ignore and try next */ }
+          }
+          // final attempt (may throw)
+          return fetch('data/games.json');
+        }
+
+        const res = await fetchGamesJson();
+        const list = await res.json();
+        // expose games list for loadGame
+        window._gamesList = list;
+        // If the generator already emitted server-side cards into `#gamesGrid`,
+        // avoid clearing and re-rendering them on the client. Re-rendering the
+        // entire grid causes a layout shift (CLS) because the content below
+        // moves while cards are replaced. Only render client-side when the
+        // grid is empty.
+        const alreadyRendered = grid.querySelector('.game-card-mini');
+
+        // derive repo base and initial selection from pathname (/g1/) or hash or fallback to first item
+        const _globalSegs = location.pathname.split('/').filter(Boolean);
+        // Respect any build-time injected value on window. Otherwise, wait until
+        // we've loaded the games list and only treat the first path segment as
+        // a repo base if it is NOT a known game id (avoids mis-detecting /g1/ as
+        // the repo base when viewing a per-game page).
+        if (!(window._globalRepoBase && typeof window._globalRepoBase === 'string' && window._globalRepoBase.length)){
+          // default to empty; will set below after we have `list` available
+          window._globalRepoBase = '';
+        }
+        function idFromLocation(){
+          // try pathname first: e.g. /g1/ or /g1
+          const p = location.pathname.split('/').filter(Boolean);
+          if (p.length > 0){
+            const cand = p[0];
+            if (list.find(x=>x.id===cand)) return cand;
+          }
+          // fallback to hash
+          if (location.hash) return location.hash.replace('#','');
+          return null;
+        }
+
+        // (buildTargetForId is intentionally global; see top-level definition)
+
+        // Now that `list` is available, set repo base from the first path segment
+        // only when that segment does not match a known game id.
+        if ((!window._globalRepoBase || window._globalRepoBase === '') && _globalSegs.length > 0){
+          const first = _globalSegs[0];
+          const isGameId = !!list.find(x=>x.id === first);
+          if (!isGameId){ window._globalRepoBase = '/' + first; }
+          else { window._globalRepoBase = ''; }
+        }
+
+        const initialId = idFromLocation() || (list[0] && list[0].id);
+        const initialGame = list.find(x=>x.id===initialId) || list[0];
+        if (initialGame){
+          iframe.src = initialGame.embedUrl;
+          document.querySelector('h1').textContent = initialGame.title;
+          document.title = initialGame.title + ' — Play Online';
+          // Only update the address bar if the current location already contained an id
+          // (idFromLocation returned a non-null value). If user opened the root `/`,
+          // keep the address as `/` to avoid automatic navigation appearance.
+          if (idFromLocation()) {
+            history.replaceState(null,'', buildTargetForId(initialGame.id));
+          }
+          // ensure the initial page description and meta reflect the selected game
+          try{ if (typeof updateRootDesc === 'function') updateRootDesc(initialGame); }catch(e){ console.error('init updateRootDesc failed', e); }
+          try{ if (typeof updateMeta === 'function') updateMeta(initialGame); }catch(e){ console.error('init updateMeta failed', e); }
+        }
+
+        function createCardNode(g){
+          const card = document.createElement('div');
+          card.className = 'game-card-mini';
+          card.setAttribute('data-id', g.id);
+          const img = document.createElement('img');
+          const srcCandidates = [
+            'assets/games/' + (g.img && g.img[0] ? g.img[0] : ''),
+            'data/' + (g.img && g.img[0] ? g.img[0] : ''),
+            g.img && g.img[0] ? g.img[0] : ''
+          ];
+          const repoBase = (window._globalRepoBase && typeof window._globalRepoBase === 'string') ? window._globalRepoBase.replace(/\/+$/,'') : '';
+          function resolveCandidate(s){
+            if (!s) return '';
+            if (s.indexOf('http://')===0 || s.indexOf('https://')===0) return s;
+            try{
+              if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string' && window._globalSiteRoot.replace(/\/+$/,'')){
+                const root = window._globalSiteRoot.replace(/\/+$/,'');
+                if (s.indexOf('/')===0) return root + s;
+                return root + '/' + s;
+              }
+            }catch(e){}
+            const depth = location.pathname.split('/').filter(Boolean).length;
+            const relPrefix = depth > 0 ? Array(depth).fill('..').join('/') + '/' : '';
+            if (s.indexOf('/')===0) return relPrefix + s.replace(/^\/+/, '');
+            return relPrefix + s;
+          }
+          const realSrc = (srcCandidates.map(resolveCandidate).find(s=>s && s.length>0)) || '';
+          img.alt = g.title;
+          try{ img.decoding = 'async'; img.setAttribute('importance','low'); }catch(e){}
+          img.src = realSrc;
+          const meta = document.createElement('div');
+          meta.className = 'gmeta';
+          const metaRow = document.createElement('div');
+          metaRow.className = 'meta-row';
+          const titleEl = document.createElement('div');
+          titleEl.className = 'title';
+          titleEl.textContent = g.title;
+          const pubEl = document.createElement('div');
+          pubEl.className = 'publisher';
+          const pubName = (g && g.rating && (g.rating.ratingValue !== undefined && g.rating.ratingValue !== null)) ? String(g.rating.ratingValue) : ((typeof g.publisher === 'string') ? g.publisher : (g.publisher && (g.publisher.name || g.publisher)) || '');
+          pubEl.textContent = pubName;
+          metaRow.appendChild(titleEl);
+          metaRow.appendChild(pubEl);
+          const sr = document.createElement('div');
+          sr.style.display = 'none';
+          sr.textContent = g.tags && g.tags.length ? g.tags.join(' • ') : '';
+          meta.appendChild(metaRow);
+          meta.appendChild(sr);
+          card.appendChild(img);
+          card.appendChild(meta);
+          return card;
+        }
+
+        if (!alreadyRendered){
+          list.forEach(g=>{
+            const card = createCardNode(g);
+            grid.appendChild(card);
+            if (g.id === initialGame.id) card.style.outline = '2px solid rgba(255,203,5,0.12)';
+          });
+        } else {
+          // Ensure the server-rendered selection outline matches the initial game
+          if (initialGame){
+            Array.from(grid.querySelectorAll('.game-card-mini')).forEach(card=>{
+              try{ if (card.getAttribute('data-id')===initialGame.id) card.style.outline = '2px solid rgba(255,203,5,0.12)'; else card.style.outline = ''; }catch(e){}
+            });
+          }
+          // Append any missing game cards that were not server-rendered.
+          try{
+            const present = new Set(Array.from(grid.querySelectorAll('.game-card-mini')).map(n=>n.getAttribute('data-id')));
+            list.forEach(g=>{
+              if (!present.has(g.id)){
+                const card = createCardNode(g);
+                grid.appendChild(card);
+                if (g.id === initialGame.id) card.style.outline = '2px solid rgba(255,203,5,0.12)';
+              }
+            });
+          }catch(e){ console.error('append missing cards failed', e); }
+        }
+
+        // per-card listeners removed — delegation below handles clicks reliably
+
+      }catch(e){
+        grid.textContent = 'Failed to load games.';
+        console.error(e);
+      }
+    })();
+
+    // Debounced loader: collapse rapid calls and only load the last requested id
+    (function(){
+      let _loadTimeout = null;
+      let _pendingId = null;
+      let _pendingPush = true;
+      window._currentGameId = window._currentGameId || null;
+
+      function performLoad(id, push){
+        const list = window._gamesList || [];
+        const g = list.find(x=>x.id===id);
+        if (!g) return;
+        console.log('performLoad()', id, g && g.embedUrl);
+        iframe.src = g.embedUrl;
+        document.querySelector('h1').textContent = g.title;
+        document.title = g.title + ' — Play Online';
+        if (push) history.pushState(null, '', buildTargetForId(id));
+        document.querySelectorAll('.game-card-mini').forEach(card=>{ card.style.outline = ''; });
+        const selected = Array.from(document.querySelectorAll('.game-card-mini')).find(c=> c.getAttribute('data-id')===id);
+        if (selected) selected.style.outline = '2px solid rgba(255,203,5,0.12)';
+        window._currentGameId = id;
+          // update page description area to reflect the newly loaded game
+            try{ if (typeof updateRootDesc === 'function') updateRootDesc(g); }catch(e){console.error('updateRootDesc failed', e);} 
+            // update meta tags and JSON-LD shortly after DOM updates so DevTools reflects changes
+            try{ if (typeof updateMeta === 'function') setTimeout(()=>{ try{ updateMeta(g); }catch(e){console.error('updateMeta failed', e);} }, 80); }catch(e){console.error('scheduling updateMeta failed', e);} 
+      }
+
+      // update the root description area (site + per-game) so desc/vault/levels change on client navigation
+      function updateRootDesc(g){
+        const siteEl = document.getElementById('site-desc');
+        const rootEl = document.getElementById('root-desc');
+        if (!rootEl) return;
+        const siteHtml = siteEl ? siteEl.innerHTML : '';
+        let perGameHtml = '';
+        if (g.guide) perGameHtml += `<p style="color:var(--muted);margin:6px 0">${g.guide}</p>`;
+        if (g.vaultCodes && Array.isArray(g.vaultCodes) && g.vaultCodes.length){
+          perGameHtml += `<h2 style="margin-top:8px">Vault Codes</h2><p style="color:var(--muted);margin:6px 0">${g.vaultCodes.join(', ')}</p>`;
+        }
+        if (g.levels && Array.isArray(g.levels) && g.levels.length){
+          perGameHtml += `<h2 style="margin-top:8px">Levels</h2><ol style="color:var(--muted);margin:6px 0 0 18px">`;
+          g.levels.forEach(l=>{
+            const title = l.name || '';
+            const guide = l.guide || '';
+            perGameHtml += `<li><strong>${title}</strong>${guide ? ': ' + guide : ''}</li>`;
+          });
+          perGameHtml += `</ol>`;
+        }
+        // Hydration-safe update: only replace the per-game container so we don't
+        // clobber the server-rendered site HTML and cause layout shifts.
+        try{
+          const siteContainer = rootEl.querySelector('.root-site-html') || siteEl;
+          const gameContainer = rootEl.querySelector('.root-game-html');
+          if (siteContainer && siteContainer !== siteEl && siteContainer.innerHTML !== siteHtml){
+            siteContainer.innerHTML = siteHtml;
+          }
+          if (gameContainer){
+            gameContainer.innerHTML = perGameHtml;
+          } else {
+            // fallback: create the expected structure
+            rootEl.innerHTML = `<div class="root-site-html">${siteHtml}</div><div class="root-game-html">${perGameHtml}</div>`;
+          }
+          rootEl.setAttribute('data-current-game', g && g.id ? g.id : '');
+        }catch(e){ console.error('updateRootDesc hydrate failed', e); }
+      }
+
+      // update meta tags (description, keywords, canonical), OG/Twitter and JSON-LD in head
+      function updateMeta(g){
+        try{
+          const head = document.getElementsByTagName('head')[0];
+          // Prefer the build-time injected authoritative site root when available.
+          // This ensures canonical/OG/image URLs point at the ENV_SITE_ROOT (e.g.
+          // https://hhool.github.io/h5games_pok2_geodash/) rather than the current
+          // preview origin. Fall back to current origin + repo base when absent.
+          let canonicalHref = '';
+          try{
+            if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string' && window._globalSiteRoot.length){
+              const s = window._globalSiteRoot.replace(/\/+$/,'');
+              canonicalHref = s + '/' + (g.id || '') + '/';
+            } else {
+              const siteOrigin = window.location.origin.replace(/\/+$/,'');
+              // derive repo base so canonical and image URLs work on repo subpath sites
+              const _segs = location.pathname.split('/').filter(Boolean);
+              const _repoBase = _segs.length > 0 ? ('/' + _segs[0]) : '';
+              canonicalHref = siteOrigin + _repoBase + '/' + (g.id || '') + '/';
+            }
+          }catch(e){ const siteOrigin = window.location.origin.replace(/\/+$/,''); const _segs = location.pathname.split('/').filter(Boolean); const _repoBase = _segs.length > 0 ? ('/' + _segs[0]) : ''; canonicalHref = siteOrigin + _repoBase + '/' + (g.id || '') + '/'; }
+
+          // Remove stale tags first to avoid duplicates in DevTools
+          const staleSelectors = [
+            'meta[property^="og:"]',
+            'meta[name^="twitter:"]',
+            'meta[name="keywords"]',
+            'script[type="application/ld+json"]'
+          ];
+          staleSelectors.forEach(sel=>{
+            Array.from(head.querySelectorAll(sel)).forEach(n=> n.parentNode && n.parentNode.removeChild(n));
+          });
+
+          // Description meta (create or set)
+          let descMeta = head.querySelector('meta[name="description"]');
+          if (!descMeta){ descMeta = document.createElement('meta'); descMeta.name = 'description'; head.appendChild(descMeta); }
+          descMeta.setAttribute('content', g.desc || (g.title + ' — Play Online'));
+
+          // Canonical link (create or set)
+          let canonical = head.querySelector('link[rel="canonical"]');
+          if (!canonical){ canonical = document.createElement('link'); canonical.rel = 'canonical'; head.appendChild(canonical); }
+          canonical.href = canonicalHref;
+
+          // Keywords meta
+          const kw = (g.keywords && g.keywords.length) ? g.keywords.join(', ') : '';
+          const kwMeta = document.createElement('meta'); kwMeta.name = 'keywords'; kwMeta.content = kw; head.appendChild(kwMeta);
+
+          // OpenGraph / Twitter: create fresh tags
+          // normalize client-side image path to point at dist assets directory
+          let __imgPath = (g.img && g.img[0]) ? String(g.img[0]).replace(/^\/+/, '') : '';
+          if (__imgPath && !__imgPath.startsWith('assets/')){
+            __imgPath = __imgPath.replace(/^games\//, '');
+            __imgPath = 'assets/games/' + __imgPath;
+          }
+          // build image URL: prefer the injected ENV_SITE_ROOT when present to
+          // ensure images are absolute under GitHub Pages. Fall back to current
+          // origin + repo base.
+          let imageUrl = '';
+          try{
+            if (window._globalSiteRoot && typeof window._globalSiteRoot === 'string' && window._globalSiteRoot.length){
+              const root = window._globalSiteRoot.replace(/\/+$/,'');
+              imageUrl = __imgPath ? (root + '/' + __imgPath) : (root + '/assets/cover.jpg');
+            } else {
+              const siteOrigin = window.location.origin.replace(/\/+$/,'');
+              const _segs = location.pathname.split('/').filter(Boolean);
+              const _repoBase = _segs.length > 0 ? ('/' + _segs[0]) : '';
+              imageUrl = __imgPath ? (siteOrigin + _repoBase + '/' + __imgPath) : (siteOrigin + _repoBase + '/assets/cover.jpg');
+            }
+          }catch(e){ const siteOrigin = window.location.origin.replace(/\/+$/,''); const _segs = location.pathname.split('/').filter(Boolean); const _repoBase = _segs.length > 0 ? ('/' + _segs[0]) : ''; imageUrl = __imgPath ? (siteOrigin + _repoBase + '/' + __imgPath) : (siteOrigin + _repoBase + '/assets/cover.jpg'); }
+          function c(name, attr, value){ const m = document.createElement('meta'); m.setAttribute(attr, name); m.setAttribute('content', value); head.appendChild(m); }
+          c('og:title','property', g.title);
+          c('og:description','property', g.desc || '');
+          c('og:image','property', imageUrl);
+          c('og:url','property', canonicalHref);
+          c('twitter:card','name', 'summary_large_image');
+          c('twitter:title','name', g.title);
+          c('twitter:description','name', g.desc || '');
+          c('twitter:image','name', imageUrl);
+
+          // JSON-LD: create fresh script
+          const ld = {
+            '@context': 'https://schema.org',
+            '@type': ['VideoGame','SoftwareApplication'],
+            name: g.title,
+            url: canonicalHref,
+            description: g.desc || '',
+            image: imageUrl,
+            applicationCategory: 'Game',
+            operatingSystem: 'Web',
+            author: g.publisher || { '@type':'Organization', name: (g.publisher && g.publisher.name) || '' }
+          };
+          if (g.rating) ld.aggregateRating = g.rating;
+          const s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(ld); head.appendChild(s);
+
+          console.log('updateMeta applied:', { title: document.title, canonical: canonicalHref, desc: (g.desc||'') });
+        }catch(e){ console.error('updateMeta failed', e); }
+      }
+
+      window.loadGame = function(id, push=true){
+        _pendingId = id;
+        _pendingPush = push;
+        if (_loadTimeout) clearTimeout(_loadTimeout);
+        _loadTimeout = setTimeout(()=>{
+          performLoad(_pendingId, _pendingPush);
+          _loadTimeout = null;
+          _pendingId = null;
+        }, 120);
+      };
+    })();
+
+    // Delegated click handler on the grid — more robust when nodes are replaced
+    (function delegatedGridClicks(){
+      const grid = document.getElementById('gamesGrid');
+      if (!grid) return;
+      grid.addEventListener('click', (e)=>{
+        // allow modified clicks (ctrl/meta/shift/alt) and middle clicks to perform
+        // browser default (open in new tab/window). For plain left-clicks,
+        // intercept and either navigate (from homepage) or use SPA `loadGame`.
+        const anchor = e.target.closest && e.target.closest('a');
+        if (anchor && anchor.getAttribute('href')){
+          const href = anchor.getAttribute('href');
+          // if it's an internal anchor and user used a modifier, let browser handle it
+          if ((href.startsWith('/') || href.startsWith(window.location.origin)) && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button === 1)){
+            return;
+          }
+        }
+        const card = e.target.closest && e.target.closest('.game-card-mini');
+        if (!card) return;
+        const isModified = e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (e.button === 1);
+        // if user used a modifier or non-left click, do not hijack
+        if (isModified) return;
+        if (e.button && e.button !== 0) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const id = card.getAttribute('data-id');
+        if (!id) return;
+        // determine if we're currently at the site's homepage relative to the repo base
+        // If the current pathname already contains a game id (we're on a per-game
+        // page), prefer server navigation so the address and server-rendered
+        // head/meta update. Otherwise perform SPA navigation.
+        const shouldServerNavigate = (()=>{
+          try{
+            const parts = location.pathname.split('/').filter(Boolean);
+            if (parts.length === 0) return false;
+            // If any path segment corresponds to a known game id (DOM first,
+            // then data), we are on a per-game page and should server-navigate.
+            for (const seg of parts){
+              try{
+                if (grid && grid.querySelector('[data-id="' + seg + '"]')) return true;
+              }catch(e){ /* ignore DOM errors */ }
+            }
+            // fallback to games list if already loaded
+            const list = (window._gamesList && Array.isArray(window._gamesList)) ? window._gamesList : [];
+            for (const seg of parts){ if (list.find(x=>x.id === seg)) return true; }
+            return false;
+          }catch(e){ return false; }
+        })();
+        if (shouldServerNavigate){
+          const target = buildTargetForId(id);
+          try{ window.location.assign(target); }catch(err){ window.location.href = target; }
+          return;
+        }
+        // otherwise perform SPA navigation
+        loadGame(id);
+      });
+    })();
+
+    // Fullscreen and Reset button handlers
+    (function attachControlHandlers(){
+      const btnFull = document.getElementById('btnFull');
+      const btnReset = document.getElementById('btnReset');
+      if (btnFull){
+        btnFull.addEventListener('click', async (e)=>{
+          try{
+            // prefer making the iframe fullscreen; fall back to its parent container
+            if (document.fullscreenElement){
+              await document.exitFullscreen();
+              return;
+            }
+            if (iframe.requestFullscreen) await iframe.requestFullscreen();
+            else if (iframe.parentElement && iframe.parentElement.requestFullscreen) await iframe.parentElement.requestFullscreen();
+            else if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+          }catch(err){ console.warn('Fullscreen request failed', err); }
+        });
+      }
+      if (btnReset){
+        btnReset.addEventListener('click', (e)=>{
+          try{
+            // if we know current game and its embedUrl, reload that URL to reset state
+            const list = window._gamesList || [];
+            const id = window._currentGameId;
+            const g = list.find(x=>x.id===id);
+            if (g && g.embedUrl){
+              // force reload by toggling src
+              const cur = iframe.src;
+              iframe.src = '';
+              // small delay to ensure iframe unloads then reassign
+              setTimeout(()=>{ iframe.src = g.embedUrl; }, 50);
+            } else {
+              // try reloading iframe contentWindow as fallback
+              try{ iframe.contentWindow && iframe.contentWindow.location && iframe.contentWindow.location.reload(); }catch(e){ iframe.src = iframe.src; }
+            }
+          }catch(err){ console.warn('Reset failed', err); }
+        });
+      }
+    })();
+
+    // respond to back/forward navigation and load matching game without pushing history
+    window.addEventListener('popstate', ()=>{
+      const id = (function(){
+        const p = location.pathname.split('/').filter(Boolean);
+        if (p.length>0) return p[0];
+        if (location.hash) return location.hash.replace('#','');
+        return null;
+      })();
+      if (id){ loadGame(id, false); }
+    });
+
+    // Images are loaded immediately; no lazy-loading in client
+    (function lazyLoadInit(){ /* no-op: images already assigned src when created */ })();
+
+    // detail modal removed — no-op placeholders kept for backward compatibility
+    function openDetail(){ /* removed */ }
+    function closeDetail(){ /* removed */ }
+  </script>
+</body>
+</html>

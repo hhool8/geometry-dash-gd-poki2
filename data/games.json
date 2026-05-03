@@ -1,0 +1,393 @@
+[
+  {
+    "id": "geometry-dash-classic",
+    "title": "Geometry Dash Classic",
+    "img": ["https://img.gamedistribution.com/8b65f47d53a6406c8bc767cd1a16a2ec-512x384.jpg"],
+    "tags": ["geometry dash", "classic", "arcade", "rhythm"],
+    "keywords": ["geometry dash classic", "geometry dash unblocked", "geometry dash online", "geometry dash free", "rhythm platformer"],
+    "guide": "The original Geometry Dash experience: a cube that hops, flips, and flies through geometric obstacles in sync with an electronic soundtrack. Tap once to jump, hold to auto-jump in ship mode. Every level is perfectly synced to the music — treat it like a dance rather than a reflex test. Use practice mode with checkpoints to master difficult segments before attempting a full run.",
+    "levels": [
+      {"name": "Stereo Madness", "guide": "The classic beginner level. Sync your taps to the beat and use the low gravity portals to gain height quickly."},
+      {"name": "Back on Track", "guide": "Introduces the ship sequence. Hold lightly in ship mode to maintain altitude and avoid ceiling spikes."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/8b65f47d53a6406c8bc767cd1a16a2ec/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-dash-classic/",
+    "desc": "The original rhythm-based platformer — guide your cube through spike-filled levels perfectly synced to an electronic soundtrack. No download required.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.8, "ratingCount": 25000},
+    "publisher": {"@type": "Organization", "name": "RobTop Games"}
+  },
+  {
+    "id": "geometry-dash-bloodbath",
+    "title": "Geometry Dash Bloodbath",
+    "img": ["https://img.gamedistribution.com/81c2aff562814e699b091c2bf8504f60-512x384.jpg"],
+    "tags": ["geometry dash", "extreme", "hardcore", "kiz10"],
+    "keywords": ["geometry dash bloodbath", "geometry dash extreme demon", "geometry dash hard", "geometry dash unblocked", "geometry dash online"],
+    "guide": "One of the most iconic extreme-demon levels ever created. This is for highly experienced players only. Every pixel requires perfect timing. Use practice mode extensively — there are no shortcuts to beating Bloodbath. Focus on memorizing each segment before attempting complete runs.",
+    "levels": [
+      {"name": "Bloodbath Full Run", "guide": "Break into sections of 10% and memorize each one. 0-20% is the warmup; 40-60% contains the hardest wave sequences; the final 20% demands flawless execution."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/81c2aff562814e699b091c2bf8504f60/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-dash-bloodbath/",
+    "desc": "Geometry Dash Bloodbath — the legendary extreme demon level. An intense rhythm-platformer challenge for hardcore players.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.7, "ratingCount": 8500},
+    "publisher": {"@type": "Organization", "name": "kiz10"}
+  },
+  {
+    "id": "geometry-neon-dash-rainbow",
+    "title": "Geometry Neon Dash Rainbow",
+    "img": ["https://img.gamedistribution.com/e9457a71bace4388ac622a4a7329e71b-512x384.jpg"],
+    "tags": ["geometry dash", "neon", "rainbow", "kiz10"],
+    "keywords": ["geometry neon dash rainbow", "geometry dash neon", "rainbow dash game", "geometry dash unblocked", "neon platformer"],
+    "guide": "Vivid rainbow visuals set the stage for this neon-themed geometry runner. The color-coded obstacle lanes give you a split-second preview of what's coming — use that visual cue to time your taps. Rainbow transitions signal speed changes, so prepare to adjust your rhythm accordingly.",
+    "levels": [
+      {"name": "Rainbow Rush", "guide": "Each color band corresponds to a different obstacle type. Learn the color-to-obstacle mapping early and use it to anticipate jumps before the obstacle appears on screen."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/e9457a71bace4388ac622a4a7329e71b/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-neon-dash-rainbow/",
+    "desc": "Geometry Neon Dash Rainbow — a vivid neon take on geometry running with rainbow color lanes and rhythm-synced obstacles.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.5, "ratingCount": 5200},
+    "publisher": {"@type": "Organization", "name": "kiz10"}
+  },
+  {
+    "id": "geometry-neon-dash-subzero",
+    "title": "Geometry Neon Dash Subzero",
+    "img": ["https://img.gamedistribution.com/1f37997f4c6845519807e0a335ed1c75-512x384.jpg"],
+    "tags": ["geometry dash", "neon", "subzero", "kiz10"],
+    "keywords": ["geometry neon dash subzero", "geometry neon subzero", "geometry dash subzero unblocked", "neon platformer online", "geometry dash free"],
+    "guide": "A frosty neon variant where ice-blue visuals and slippery physics add a new layer of challenge. The subzero theme means obstacles arrive in clusters — treat each cluster as a single rhythmic phrase and tap through it without pausing.",
+    "levels": [
+      {"name": "Icy Corridor", "guide": "The sliding physics mean inputs register with a slight delay. Tap half a beat early compared to standard geometry dash timing."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/1f37997f4c6845519807e0a335ed1c75/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-neon-dash-subzero/",
+    "desc": "Geometry Neon Dash Subzero — an ice-themed neon geometry runner with cluster obstacles and slippery physics.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3800},
+    "publisher": {"@type": "Organization", "name": "kiz10"}
+  },
+  {
+    "id": "geometry-rush",
+    "title": "Geometry Rush",
+    "img": ["https://img.gamedistribution.com/45c5530f8d3f40cdbdf6c68a85e27685-512x384.jpg"],
+    "tags": ["geometry dash", "rush", "speed", "arcade"],
+    "keywords": ["geometry rush", "geometry rush unblocked", "geometry dash rush game", "fast geometry game", "geometry platformer"],
+    "guide": "Geometry Rush cranks the speed dial higher than classic GD. Short levels with aggressive tempo require instinctive reactions rather than memorization. Focus on the audio cue — a rising pitch always signals an upcoming cluster of obstacles.",
+    "levels": [
+      {"name": "Speed Trial", "guide": "Keep your eyes on the character rather than the background. At high speeds the background becomes a blur — focus on the center of the screen for stable timing."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/45c5530f8d3f40cdbdf6c68a85e27685/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-rush/",
+    "desc": "Geometry Rush — a high-speed geometry runner where fast reflexes and audio cues keep you alive through relentless obstacle waves.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 4100},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geometry-jump-1",
+    "title": "Geometry Jump",
+    "img": ["https://img.gamedistribution.com/3355157788a9413daa1c186d2e20eae7-512x384.jpg"],
+    "tags": ["geometry dash", "jump", "shapes", "newgamess"],
+    "keywords": ["geometry jump", "geometry jump unblocked", "geometry dash jump game", "jump through geometry shapes", "geometry platformer free"],
+    "guide": "Geometry Jump focuses on vertical precision — your cube leaps between geometric shapes stacked at varying heights. The key is reading the shape silhouettes ahead and pre-timing your jump before you reach the edge. Short, snappy taps work better than long presses here.",
+    "levels": [
+      {"name": "Shape Tower", "guide": "Identify the landing zone shape color — light-colored platforms are safe, dark ones are hazards. Plan your landing two shapes ahead for the most reliable progression."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/3355157788a9413daa1c186d2e20eae7/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-jump-1/",
+    "desc": "Geometry Jump — leap between geometric shapes in this precision platformer. Time your jumps carefully through increasingly complex shape towers.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 3200},
+    "publisher": {"@type": "Organization", "name": "newgamess"}
+  },
+  {
+    "id": "geometry-jump-2",
+    "title": "Geometry Jump 2",
+    "img": ["https://img.gamedistribution.com/9b634d67ddd6407c95effd409b947a76-512x384.jpg"],
+    "tags": ["geometry dash", "jump", "sequel", "arcade"],
+    "keywords": ["geometry jump 2", "geometry jump sequel", "geometry dash jump 2", "geometry game online", "geometry platformer unblocked"],
+    "guide": "The sequel to Geometry Jump adds new shape types and combo mechanics. Landing on certain shapes unlocks a short invincibility window — chain these shape-combos to safely cross otherwise impossible gaps.",
+    "levels": [
+      {"name": "Combo Chains", "guide": "Diamonds grant the longest invincibility windows, hexagons grant the shortest. Plan your path to land on diamonds before the densest obstacle sections."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/9b634d67ddd6407c95effd409b947a76/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-jump-2/",
+    "desc": "Geometry Jump 2 — the sequel with combo chains and new shape types. Chain landings for invincibility and conquer tougher geometric obstacles.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 2800},
+    "publisher": {"@type": "Organization", "name": "GM Media"}
+  },
+  {
+    "id": "geometry-vibes",
+    "title": "Geometry Vibes",
+    "img": ["https://img.gamedistribution.com/b3507beea8bc46638a6d5e7c768a8202-512x384.jpg"],
+    "tags": ["geometry dash", "vibes", "music", "gameVgames"],
+    "keywords": ["geometry vibes", "geometry vibes unblocked", "geometry vibes online", "geometry dash vibes", "music rhythm platformer"],
+    "guide": "Geometry Vibes wraps classic GD-style gameplay in a chill lo-fi aesthetic. Slower tempo than standard GD but with dense visual layering — use the ambient audio track as a timing guide. When the bass drops, expect a difficulty spike.",
+    "levels": [
+      {"name": "Chill Wave", "guide": "Follow the bass rhythm for your primary timing. Visual depth layers can be distracting — focus on the foreground obstacles only."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/b3507beea8bc46638a6d5e7c768a8202/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-vibes/",
+    "desc": "Geometry Vibes — a lo-fi aesthetic geometry runner where the ambient soundtrack guides your timing through layered visual obstacles.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.5, "ratingCount": 4600},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "geometry-vibes-3d",
+    "title": "Geometry Vibes 3D",
+    "img": ["https://img.gamedistribution.com/c0c42134197b4b018004ee6eed339851-512x384.jpg"],
+    "tags": ["geometry dash", "vibes", "3D", "gameVgames"],
+    "keywords": ["geometry vibes 3d", "geometry 3d game", "geometry dash 3d unblocked", "3d geometry platformer", "geometry vibes online"],
+    "guide": "Geometry Vibes 3D adds depth perspective to the geometry runner formula. Obstacles now have foreground/background lanes — tap to switch lanes in addition to jumping. Read the lane color (red vs blue) well in advance and commit early.",
+    "levels": [
+      {"name": "Depth Runner", "guide": "The perspective shift means obstacles at the far side of the screen are closer than they look. Start your lane switch 1.5 seconds before the obstacle appears at full size."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/c0c42134197b4b018004ee6eed339851/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-vibes-3d/",
+    "desc": "Geometry Vibes 3D — a depth-perspective geometry runner where you switch lanes and jump to survive a 3D geometric gauntlet.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3900},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "geometry-vibes-x-arrow",
+    "title": "Geometry Vibes X-Arrow",
+    "img": ["https://img.gamedistribution.com/99423a2819a14804a12f30557091d567-512x384.jpg"],
+    "tags": ["geometry dash", "vibes", "arrow", "gameVgames"],
+    "keywords": ["geometry vibes x arrow", "geometry arrow game", "geometry dash arrow unblocked", "x arrow platformer", "geometry vibes online"],
+    "guide": "X-Arrow replaces the standard cube with an arrow-shaped projectile. The narrower hitbox allows threading tighter gaps but the elongated shape means vertical positioning matters more. Aim for the horizontal center of each gap — the arrowhead is your reference point.",
+    "levels": [
+      {"name": "Arrow Gauntlet", "guide": "The arrow's tail can clip ceiling spikes even when the head is clear. Treat the entire arrow length as your hitbox and target the center of all vertical gaps."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/99423a2819a14804a12f30557091d567/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-vibes-x-arrow/",
+    "desc": "Geometry Vibes X-Arrow — guide a precision arrow projectile through tight geometric corridors in this fast-paced runner.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.5, "ratingCount": 4200},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "geometry-vibes-x-ball",
+    "title": "Geometry Vibes X-Ball",
+    "img": ["https://img.gamedistribution.com/b94a8549d5b5405eb640d0b242638055-512x384.jpg"],
+    "tags": ["geometry dash", "vibes", "ball", "gameVgames"],
+    "keywords": ["geometry vibes x ball", "geometry ball game", "geometry dash ball mode", "x ball platformer", "geometry vibes online"],
+    "guide": "X-Ball swaps the cube for a rolling ball — the physics change dramatically. The ball's momentum carries it further on each jump, requiring earlier inputs than cube mode. When descending a slope, pre-tap before the bottom to use the built-up momentum for height.",
+    "levels": [
+      {"name": "Rolling Gauntlet", "guide": "The ball gains speed on downslopes. Use that speed burst to clear wide gaps. On flat sections, keep taps spaced evenly — rapid tapping causes the ball to skip unpredictably."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/b94a8549d5b5405eb640d0b242638055/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-vibes-x-ball/",
+    "desc": "Geometry Vibes X-Ball — roll your ball through momentum-based geometry courses where physics and timing combine for unique platforming.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3600},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "geometry-vibes-monster",
+    "title": "Geometry Vibes Monster",
+    "img": ["https://img.gamedistribution.com/6db1b18f83524462ad7e5d23792552db-512x384.jpg"],
+    "tags": ["geometry dash", "vibes", "monster", "gameVgames"],
+    "keywords": ["geometry vibes monster", "geometry monster game", "geometry dash monster unblocked", "monster platformer online", "geometry vibes"],
+    "guide": "Monster mode gives your character special stomp attacks in addition to standard jumps. Stomping on top of cube-shaped obstacles destroys them and gives you a brief hover. Use this strategically on tight sections where a normal jump wouldn't clear the obstacle.",
+    "levels": [
+      {"name": "Monster Mayhem", "guide": "Stomp on lit-up cube obstacles for free hover time. Save standard jumps for spike sequences — stomping on spikes does not protect you."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/6db1b18f83524462ad7e5d23792552db/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-vibes-monster/",
+    "desc": "Geometry Vibes Monster — stomp obstacles, hover, and crush through geometry courses in this action-packed monster-themed runner.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 3100},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "wave-dash",
+    "title": "Wave Dash",
+    "img": ["https://img.gamedistribution.com/50d154abb6c5483b847cbeea848e73ff-512x384.jpg"],
+    "tags": ["geometry dash", "wave", "dash", "arcade"],
+    "keywords": ["wave dash", "wave dash unblocked", "geometry wave game", "geometry dash wave mode", "wave platformer online"],
+    "guide": "Wave Dash is all about the wave vehicle from standard Geometry Dash. Hold to go up, release to go down — simple in theory, but the wave moves fast and the diagonal spike corridors are unforgiving. Practice the breathing rhythm: inhale on the up-phase, exhale on the down-phase.",
+    "levels": [
+      {"name": "Wave Corridor", "guide": "Maintain the center line of the corridor as your default position. Deviation to extremes leaves no room to recover. Small, gentle holds keep you centered."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/50d154abb6c5483b847cbeea848e73ff/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/wave-dash/",
+    "desc": "Wave Dash — master the wave vehicle from Geometry Dash in pure wave-corridor levels that test your hold-and-release precision.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.5, "ratingCount": 5100},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "wave-road-3d",
+    "title": "Wave Road 3D",
+    "img": ["https://img.gamedistribution.com/39f3d521b1134600ad5703502ca9d247-512x384.jpg"],
+    "tags": ["geometry dash", "wave", "3D", "gameVgames"],
+    "keywords": ["wave road 3d", "wave road game", "3d wave geometry", "geometry wave 3d unblocked", "wave runner online"],
+    "guide": "Wave Road 3D combines the wave mechanics of Geometry Dash with a 3D runner perspective. Two wave paths run simultaneously — you switch between them using left/right arrow keys (or swipe) while holding/releasing to control altitude. Master one path first, then learn the switch timing.",
+    "levels": [
+      {"name": "Dual Wave", "guide": "The left path is always more forgiving. Start by clearing the left path consistently before attempting right-path switches. Switch when you see a diamond marker."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/39f3d521b1134600ad5703502ca9d247/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/wave-road-3d/",
+    "desc": "Wave Road 3D — a 3D dual-wave runner where you switch between parallel wave lanes while mastering hold-and-release altitude control.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3700},
+    "publisher": {"@type": "Organization", "name": "gameVgames"}
+  },
+  {
+    "id": "geometry-wave-hero",
+    "title": "Geometry Wave Hero",
+    "img": ["https://img.gamedistribution.com/392a2a937de749e3afeb31cbbca053d6-512x384.jpg"],
+    "tags": ["geometry dash", "wave", "hero", "kiz10"],
+    "keywords": ["geometry wave hero", "geometry wave unblocked", "wave hero game", "geometry dash wave hero online", "wave platformer free"],
+    "guide": "Geometry Wave Hero adds a hero narrative to the wave runner. Collect star pickups during the wave run to unlock power-ups. The shield power-up absorbs one hit — save it for the dense spike clusters around the 70% mark of each level.",
+    "levels": [
+      {"name": "Hero's Journey", "guide": "Stars spawn on the left side of the corridor. Bias your wave slightly left to collect them without breaking rhythm. The shield pickups appear in circular formations — thread through the circle center to grab all of them."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/392a2a937de749e3afeb31cbbca053d6/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-wave-hero/",
+    "desc": "Geometry Wave Hero — a wave runner with hero mechanics: collect stars, unlock shields, and survive spike-filled geometry courses.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 2900},
+    "publisher": {"@type": "Organization", "name": "kiz10"}
+  },
+  {
+    "id": "geometry-arrow",
+    "title": "Geometry Arrow",
+    "img": ["https://img.gamedistribution.com/9ee26ba4405c456094c70af7dc31a524-512x384.jpg"],
+    "tags": ["geometry dash", "arrow", "precision", "playgama"],
+    "keywords": ["geometry arrow", "geometry arrow unblocked", "arrow geometry game", "geometry dash arrow online", "precision runner"],
+    "guide": "Geometry Arrow fires your arrow-shaped character through a maze of angular corridors. The arrow has a fixed forward velocity — you only control the angle by tapping (nose up) or releasing (nose down). Thread needle-thin gaps by finding the exact angle and holding it perfectly steady.",
+    "levels": [
+      {"name": "Needle Corridor", "guide": "Identify the entry angle of each narrow corridor before you reach it. If the corridor slopes upward, tap to pitch up by 15 degrees. If it slopes down, release fully. Never make angle adjustments mid-corridor."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/9ee26ba4405c456094c70af7dc31a524/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-arrow/",
+    "desc": "Geometry Arrow — angle your arrow through razor-thin geometric corridors in this precision-flying runner.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3400},
+    "publisher": {"@type": "Organization", "name": "Playgama"}
+  },
+  {
+    "id": "geometry-arrow-2",
+    "title": "Geometry Arrow 2",
+    "img": ["https://img.gamedistribution.com/93ec13ded90f4ef8b46b91f7654945cd-512x384.jpg"],
+    "tags": ["geometry dash", "arrow", "sequel", "playgama"],
+    "keywords": ["geometry arrow 2", "geometry arrow sequel", "arrow geometry game 2", "geometry dash arrow 2 unblocked", "precision runner online"],
+    "guide": "The sequel introduces rotating corridors — the maze tilts as you fly, shifting your required angle constantly. Adapt quickly: the tilt speed is constant, so you can calculate the required angle offset before each rotation phase begins.",
+    "levels": [
+      {"name": "Rotating Maze", "guide": "The corridor tilts clockwise at a fixed rate. Pre-angle slightly in the opposite direction of the tilt and let the rotation bring you into alignment. This keeps your adjustments minimal and smooth."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/93ec13ded90f4ef8b46b91f7654945cd/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-arrow-2/",
+    "desc": "Geometry Arrow 2 — the sequel adds rotating corridors that constantly shift your required flight angle in this precision arrow runner.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3000},
+    "publisher": {"@type": "Organization", "name": "Playgama"}
+  },
+  {
+    "id": "arrow-wave",
+    "title": "Arrow Wave",
+    "img": ["https://img.gamedistribution.com/86775b35a64547cfbdad86518343933e-512x384.jpg"],
+    "tags": ["geometry dash", "arrow", "wave", "nexus"],
+    "keywords": ["arrow wave", "arrow wave unblocked", "geometry arrow wave game", "wave arrow runner", "geometry dash hybrid"],
+    "guide": "Arrow Wave is a hybrid: your character moves in an undulating wave pattern but steered like an arrow. Hold to curve upward, release to curve downward. The wave amplitude builds over time — in early levels it's subtle; by level 5 the oscillation is dramatic. Learn to surf the wave rather than fight it.",
+    "levels": [
+      {"name": "Amplitude Rising", "guide": "Let the natural wave carry you through wide-open sections. Only intervene with holds/releases to avoid obstacles. Over-correcting flattens the wave and removes your momentum advantage."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/86775b35a64547cfbdad86518343933e/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/arrow-wave/",
+    "desc": "Arrow Wave — a hybrid of arrow-flight and wave-running where you surf an undulating wave path through increasingly dramatic geometric corridors.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 2700},
+    "publisher": {"@type": "Organization", "name": "Nexus"}
+  },
+  {
+    "id": "jump-dash",
+    "title": "Jump Dash",
+    "img": ["https://img.gamedistribution.com/212dcfed3c2b4568b0069fcc346ad421-512x384.jpg"],
+    "tags": ["geometry dash", "jump", "dash", "arcade"],
+    "keywords": ["jump dash", "jump dash unblocked", "geometry jump dash game", "geometry dash jump run", "runner platformer free"],
+    "guide": "Jump Dash blends the jump mechanics of Geometry Dash with a dash mechanic: double-tap quickly to dash forward and phase through a single obstacle. Dashes have a 3-second cooldown — use them on the one unavoidable obstacle in each cluster, then use standard jumps for the rest.",
+    "levels": [
+      {"name": "Dash Circuit", "guide": "Identify one obstacle per cluster that is hardest to clear with a normal jump. Save your dash for that obstacle. If two obstacles are impossible without a dash, you need to find an alternate route through the cluster."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/212dcfed3c2b4568b0069fcc346ad421/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/jump-dash/",
+    "desc": "Jump Dash — a dash-enhanced geometry runner where timed double-taps phase you through obstacles in this fast-paced platformer.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 3100},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "3dash",
+    "title": "3Dash",
+    "img": ["https://img.gamedistribution.com/ba08d794f5c84775b848781e70497849-512x384.jpg"],
+    "tags": ["geometry dash", "3D", "cube", "arcade"],
+    "keywords": ["3dash", "3dash unblocked", "3d geometry dash", "3dash game online", "geometry dash 3d free"],
+    "guide": "3Dash is a fan-made Geometry Dash experience with full 3D levels. The perspective adds a Z-axis: some platforms require you to also move laterally (A/D keys or touch swipe left/right). Master 2D movement first, then layer in the lateral dodges.",
+    "levels": [
+      {"name": "Cube World 3D", "guide": "The Z-axis hazards are always sign-posted by a red side indicator on the left or right edge of the screen. When you see it, immediately swipe the indicated direction and resume your standard jump timing."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/ba08d794f5c84775b848781e70497849/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/3dash/",
+    "desc": "3Dash — a full 3D geometry dash experience with cube, ball and wave modes across three-dimensional levels.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.6, "ratingCount": 6800},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "egg-dash",
+    "title": "Egg Dash",
+    "img": ["https://img.gamedistribution.com/31b35af873d245a6855c4a5e7b9f7efb-512x384.jpg"],
+    "tags": ["geometry dash", "egg", "casual", "arcade"],
+    "keywords": ["egg dash", "egg dash unblocked", "egg geometry game", "cute geometry dash", "geometry dash casual"],
+    "guide": "Egg Dash wraps GD-style platforming in a playful egg-themed package — great for newcomers. The egg character has a slightly bouncier jump arc than the classic cube, giving you extra hang time. Use that hang time to fine-tune your landing on narrow platforms.",
+    "levels": [
+      {"name": "Egg Roll", "guide": "The egg's rolling animation on flat surfaces provides a visual timing cue — one full rotation equals one musical beat. Sync your taps to the rotation for natural rhythm matching."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/31b35af873d245a6855c4a5e7b9f7efb/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/egg-dash/",
+    "desc": "Egg Dash — a charming egg-themed geometry runner with bouncy physics, perfect for newcomers to the geometry dash genre.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 4200},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geometry-missile",
+    "title": "Geometry Missile",
+    "img": ["https://img.gamedistribution.com/4b8d5707d54e4c74b0cf631e7fff92db-512x384.jpg"],
+    "tags": ["geometry dash", "missile", "shooter", "arcade"],
+    "keywords": ["geometry missile", "geometry missile unblocked", "missile geometry game", "geometry dash missile online", "shooter runner"],
+    "guide": "Geometry Missile turns your vehicle into a missile that must thread geometric kill zones. The missile travels in a straight line unless you steer — tap/hold to pitch up, release to pitch down. The missile cannot stop — always be planning your exit before you enter each obstacle field.",
+    "levels": [
+      {"name": "Kill Zone", "guide": "Identify the safe exit vector before committing to a line through the obstacle field. There is always exactly one safe path — find it visually first, then fly it with minimal corrections."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/4b8d5707d54e4c74b0cf631e7fff92db/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-missile/",
+    "desc": "Geometry Missile — steer your missile through geometric kill zones in this unrelenting runner-shooter hybrid.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 2800},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geometry-tower-defense",
+    "title": "Geometry Tower Defense",
+    "img": ["https://img.gamedistribution.com/0f62130e4f044c5087aa4a5f1713de94-512x384.jpg"],
+    "tags": ["geometry dash", "tower defense", "strategy", "arcade"],
+    "keywords": ["geometry tower defense", "geometry tower defense unblocked", "geometry dash tower defense", "geometry strategy game", "tower defense online free"],
+    "guide": "Geometry Tower Defense blends classic tower defense strategy with geometry dash aesthetics. Enemies follow the same rhythmic paths as GD levels — place your towers on the beat markers for maximum coverage. Upgrade the rhythm tower first for the highest DPS against the wave-pattern enemies.",
+    "levels": [
+      {"name": "Wave 1: Cube Invasion", "guide": "Cube enemies are the slowest but have the most health. Place slow-towers at the mid-point of their path and damage-towers at the end. This maximizes time-in-range for both."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/0f62130e4f044c5087aa4a5f1713de94/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-tower-defense/",
+    "desc": "Geometry Tower Defense — defend against rhythm-pattern geometry enemies in this unique tower defense game with GD aesthetics.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.3, "ratingCount": 2500},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geo-dash",
+    "title": "Geo Dash",
+    "img": ["https://img.gamedistribution.com/a41ac9fe6c7042ec8765a676b92331d5-512x384.jpg"],
+    "tags": ["geometry dash", "geo", "classic", "arcade"],
+    "keywords": ["geo dash", "geo dash unblocked", "geo dash online", "geometry dash geo", "geometry runner free"],
+    "guide": "Geo Dash is a streamlined take on the geometry runner — fewer visual distractions and cleaner level design. The minimalist style means every obstacle is clearly telegraphed. Use the visual whitespace between obstacles to breathe and reset your rhythm before the next cluster.",
+    "levels": [
+      {"name": "Clean Run", "guide": "The whitespace gaps between obstacle clusters are always exactly 3 beats long. Use those 3 beats to: 1) exhale, 2) identify the next obstacle type, 3) prepare your first tap."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/a41ac9fe6c7042ec8765a676b92331d5/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geo-dash/",
+    "desc": "Geo Dash — a clean, minimalist geometry runner with clearly telegraphed obstacles and a focus on pure rhythm-based gameplay.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3800},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geometry-platformer",
+    "title": "Geometry Platformer",
+    "img": ["https://img.gamedistribution.com/b072eec82dec4ad8b6fa3a602052e90b-512x384.jpg"],
+    "tags": ["geometry dash", "platformer", "puzzle", "GameBiz"],
+    "keywords": ["geometry platformer", "geometry platformer unblocked", "geometry dash platformer", "geometry puzzle game", "platformer online free"],
+    "guide": "Geometry Platformer adds puzzle-platformer elements to the geometry runner. Some platforms only appear after you activate a trigger (a glowing orb you must touch in mid-air). Map out the trigger locations before starting a full run — triggering them in the wrong order collapses the platform sequence.",
+    "levels": [
+      {"name": "Trigger Maze", "guide": "Triggers are always positioned at the apex of a standard jump. Time your tap so you hit the orb at maximum height — this both activates the trigger and gives you the most reaction time for the next obstacle."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/b072eec82dec4ad8b6fa3a602052e90b/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-platformer/",
+    "desc": "Geometry Platformer — puzzle-platformer mechanics meet geometry dash style as you activate triggers to build paths through complex level layouts.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3200},
+    "publisher": {"@type": "Organization", "name": "GameBiz"}
+  },
+  {
+    "id": "geometry-stars",
+    "title": "Geometry Stars",
+    "img": ["https://img.gamedistribution.com/15e7309e294e4f78943d9e39fc0a0d85-512x384.jpg"],
+    "tags": ["geometry dash", "stars", "collect", "kiz10"],
+    "keywords": ["geometry stars", "geometry stars unblocked", "geometry dash stars game", "star collecting runner", "geometry game free online"],
+    "guide": "Geometry Stars adds a star collection layer to classic GD-style running. Collecting 3 stars in sequence while airborne triggers a score multiplier. Plan your jump arc to pass through star clusters at their peak — most clusters are arranged in a diagonal line matching the cube's natural jump trajectory.",
+    "levels": [
+      {"name": "Star Rush", "guide": "Star clusters always appear 2 beats before a difficult obstacle. Collect the stars, then immediately shift focus to the incoming obstacle. Train the collect-then-react transition until it's a single fluid motion."}
+    ],
+    "embedUrl": "https://html5.gamedistribution.com/15e7309e294e4f78943d9e39fc0a0d85/?gd_sdk_referrer_url=https://geometry-dash-gd.poki2.online/geometry-stars/",
+    "desc": "Geometry Stars — collect star clusters in mid-air to build score multipliers in this star-enhanced geometry dash runner.",
+    "rating": {"@type": "AggregateRating", "ratingValue": 4.4, "ratingCount": 3500},
+    "publisher": {"@type": "Organization", "name": "kiz10"}
+  }
+]
