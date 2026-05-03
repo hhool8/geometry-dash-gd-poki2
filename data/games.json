@@ -3,7 +3,7 @@
     "id": "geometry-dash-classic",
     "title": "Geometry Dash Classic",
     "img": [
-      "https://img.gamedistribution.com/8b65f47d53a6406c8bc767cd1a16a2ec-512x384.jpg"
+      "assets/games/img/m394x236/g1-geometry-dash-lite-game-m394x236.jpg"
     ],
     "tags": [
       "geometry dash",
@@ -45,7 +45,7 @@
     "id": "geometry-dash-bloodbath",
     "title": "Geometry Dash Bloodbath",
     "img": [
-      "https://img.gamedistribution.com/81c2aff562814e699b091c2bf8504f60-512x384.jpg"
+      "assets/games/img/m394x236/g2-geometry-dash-meltdown-m394x236.jpg"
     ],
     "tags": [
       "geometry dash",
@@ -83,7 +83,7 @@
     "id": "geometry-neon-dash-rainbow",
     "title": "Geometry Neon Dash Rainbow",
     "img": [
-      "https://img.gamedistribution.com/e9457a71bace4388ac622a4a7329e71b-512x384.jpg"
+      "assets/games/img/m394x236/g4-geometry-dash-world-m394x236.jpg"
     ],
     "tags": [
       "geometry dash",
@@ -121,7 +121,7 @@
     "id": "geometry-neon-dash-subzero",
     "title": "Geometry Neon Dash Subzero",
     "img": [
-      "https://img.gamedistribution.com/1f37997f4c6845519807e0a335ed1c75-512x384.jpg"
+      "assets/games/img/m394x236/g3-geometry-dash-subzero1-m394x236.jpg"
     ],
     "tags": [
       "geometry dash",
@@ -197,7 +197,7 @@
     "id": "geometry-jump-1",
     "title": "Geometry Jump",
     "img": [
-      "https://img.gamedistribution.com/3355157788a9413daa1c186d2e20eae7-512x384.jpg"
+      "assets/games/img/m394x236/geometry-jump-1.png"
     ],
     "tags": [
       "geometry dash",
@@ -235,7 +235,7 @@
     "id": "geometry-jump-2",
     "title": "Geometry Jump 2",
     "img": [
-      "https://img.gamedistribution.com/9b634d67ddd6407c95effd409b947a76-512x384.jpg"
+      "assets/games/img/m394x236/geometry-jump-2.png"
     ],
     "tags": [
       "geometry dash",
@@ -881,7 +881,7 @@
     "id": "geo-dash",
     "title": "Geo Dash",
     "img": [
-      "https://img.gamedistribution.com/a41ac9fe6c7042ec8765a676b92331d5-512x384.jpg"
+      "assets/games/img/m394x236/geo-dash.png"
     ],
     "tags": [
       "geometry dash",
